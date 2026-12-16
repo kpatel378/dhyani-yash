@@ -175,7 +175,7 @@ function frame(){
  petals.forEach((e,i)=>e.style.translate=`${tx*(10+i*2)}px ${ty*(8+i)}px`);
  petals.forEach((e,i)=>{e.style.top=((i*23+a*(120+i*9))%100)+"%";e.style.transform=`rotate(${a*500+i*40}deg)`});
  $("fan").querySelectorAll("g").forEach(g=>g.setAttribute("transform",`rotate(${g.dataset.a*clamp(b*1.5)} 150 230)`));
- const o=clamp(c*1.6)*101;$("cl").style.transform=`translateX(-${o}%)`;$("cr").style.transform=`translateX(${o}%)`;
+ const o=clamp(c*1.6)*115;$("cl").style.transform=`translateX(-${o}%)`;$("cr").style.transform=`translateX(${o}%)`;
  const d=still?1:clamp((innerHeight-$("dance").getBoundingClientRect().top)/(innerHeight*.6));
  [...$("dance").children].forEach((e,i)=>e.style.transform=`translateX(${(i?1:-1)*(1-d)*50}vw) rotate(${Math.sin(scrollY/40)*(still?0:10)}deg)`);
  $("toran").style.transform=still?"":`skewX(${Math.sin(scrollY/90)*4}deg)`;
@@ -212,6 +212,7 @@ button.btn[style*="fixed"]{border-radius:99px;border:2px solid #d3a467}
 <style>.hero #count,.hero #count b{color:#fff8ea}.curtains .dance{justify-content:center;overflow:visible}.curtains .dance span{transform:none!important}.curtains .dance img{height:auto!important;max-height:30vh;max-width:42vw}.curtains .dance span+span img{max-width:24vw}.hero .btn{background:#3b2a20;color:#fbf0da}</style>
 <style>#s2{height:auto}#s2 .pin{position:relative;height:auto;padding:3vh 0 1vh}#s2 svg{max-height:48vh}</style>
 <style>@media (max-aspect-ratio:1/1){.curtain i{background-size:200% 238.1%;aspect-ratio:1/.84}.curtain i+i{background-size:200% 312.5%}.curtain i+i+i{background-size:200% 384.6%;aspect-ratio:1/.52}#cr i{background-position-x:100%}}</style>
+<style>#s2 .pin{background:linear-gradient(180deg,#bd6664 0%,#cc8a63 18%,#dfae7c 40%,#ecd0a6 65%,#f3ebcd 100%)!important}#s2 svg{width:min(83vw,25.2rem);max-height:43vh}.curtain{background:#6f7d5c}.curtain i{margin:0 -5%}</style>
 <footer><h2>Dhyani &amp; Yash</h2><p>21 January 2027</p></footer>
 <script>
 const hero=document.querySelector(".hero");
