@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preload" as="image" href="palace.webp"><link rel="preload" as="image" href="couple.webp"><title>Dhyani &amp; Yash Wedding Invitation</title>
+<meta name="claude:search" content="An Indian wedding invitation website that tells a story as you scroll: a couple meet in a palace window, a peacock fans open, curtains part and dancers arrive. Guests see the couple, a countdown, the ceremony schedule and venue, and can send an RSVP through WhatsApp. It is also known as a digital shaadi card or e-invite.">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fdf3f5;--card:#fff;--ink:#3b1030;--rani:#a3125c;--leaf:#0d5c56;--gold:#e89a0c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1f0a1a;--card:#321229;--ink:#fbe9f1;--rani:#ff7db8;--leaf:#72d3c6;--gold:#ffb627}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1f0a1a;--card:#321229;--ink:#fbe9f1;--rani:#ff7db8;--leaf:#72d3c6;--gold:#ffb627}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 Mukta,sans-serif;text-align:center}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.2;color:var(--rani);margin:.3em 0}
+h1{font-size:clamp(2.8rem,12vw,5rem)}h2{font-size:2rem}h3{font-size:1.35rem}
+.toran{height:80px;display:flex;justify-content:space-around;overflow:hidden;border-top:6px solid var(--leaf)}
+.toran i{width:18px;height:var(--h);background:radial-gradient(circle,var(--gold) 55%,#d35400 68%,transparent 72%) 0 0/18px 18px repeat-y}
+.toran i:nth-child(odd){--h:72px}.toran i:nth-child(even){--h:36px}
+section{max-width:38rem;margin:0 auto;padding:2.5rem 1.25rem}
+.arch{margin:1.5rem 1rem;max-width:30rem;padding:4rem 1.5rem 2.5rem;background:var(--card);border:3px double var(--gold);border-radius:50% 50% 14px 14px/32% 32% 14px 14px}
+@media(min-width:520px){.arch{margin-inline:auto}}
+.count{display:flex;justify-content:center;gap:1.5rem}.count b{display:block;font:2.2rem 'Rozha One',serif;color:var(--leaf)}
+ul{list-style:none;padding:0;text-align:left}
+li{display:grid;grid-template-columns:6.5rem 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px dashed var(--gold)}
+li h3{margin:0}li time{font-weight:600;color:var(--leaf)}li p{margin:0}
+label{display:block;text-align:left;font-weight:600;margin-top:.8rem}
+input,select{width:100%;padding:.7rem;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--gold);border-radius:8px}
+.btn{display:inline-block;margin-top:1.2rem;padding:.75rem 1.6rem;font:600 1rem Mukta,sans-serif;background:var(--rani);color:var(--bg);border:0;border-radius:99px;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.stage{height:260vh}.pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.pin svg{width:min(92vw,28rem);max-height:66vh;overflow:visible}
+.hero{background:linear-gradient(160deg,#fbeed0,#e8a98c 60%,#b9566a);color:#3b1030}.hero h1,.hero p{color:#3b1030;margin:0}.hero h1{font-size:clamp(2.2rem,9vw,4rem)}
+.petal{position:absolute;width:14px;height:20px;border-radius:50% 0;background:var(--gold)}
+.curtains{height:220vh}.curtains .pin>ul{max-width:32rem;width:90%}.curtain{position:absolute;top:0;bottom:0;width:51%;z-index:2;background:repeating-linear-gradient(90deg,#7c0f3f 0 22px,#b01c5c 40px,#7c0f3f 58px);border-bottom:14px solid var(--gold)}
+.curtain.l{left:0}.curtain.r{right:0}
+.curtains li{padding:.45rem 0}.curtains li p{font-size:.95rem}
+.dance{display:flex;justify-content:center;gap:3rem;font-size:5rem;overflow:hidden}.dance span{display:inline-block}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}.gal div{aspect-ratio:3/4;border:3px double var(--gold);border-radius:99px 99px 8px 8px;background:var(--card);display:grid;place-items:center;transition:.8s}
+.pop{opacity:0;transform:translateY(40px) scale(.9)}.pop.in{opacity:1;transform:none}.gal div.pop.in{transition:.8s}li{transition:.7s}
+.toran{transform-origin:top}
+.vivah{width:min(90%,28rem);padding:2.2rem 1rem 1rem;border:3px double #c8862b;border-radius:14rem 14rem 14px 14px;font-size:min(1.05rem,2.1vh);line-height:1.45}.vivah p{margin:.45rem 0}.vivah h2{font-size:2.3em}
+.curtains .pin>.poms{position:absolute;top:0;left:0;right:0}
+.curtain{border:0;background:linear-gradient(115deg,transparent 45%,#fff6cf40 46% 62%,transparent 63%),repeating-linear-gradient(90deg,#4f5f45 0,#a9b48c 28px,#c9cda6 44px,#66765a 56px)}
+.curtain svg{position:absolute;left:0;width:100%;max-width:none;max-height:none}
+.hang{position:absolute;top:96px;left:0;right:0;display:flex;justify-content:space-around}.hang i{width:22px;height:var(--h);background:radial-gradient(circle at 50% calc(100% - 11px),#f28c0f 8px,#d9630a 10px,transparent 11px),linear-gradient(#4f7d4a,#4f7d4a) 50% 0/2px calc(100% - 18px) no-repeat}.hang i::after{content:"✿";display:block;font:normal 24px/1 serif;color:#fffaf0;text-align:center;margin-top:8px}
+.mandvo,.curtains .pin{padding:0 1rem 3rem;background:#f6e8ca url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='110'%3E%3Cg fill='%23e8c99a' opacity='.35'%3E%3Cpath d='M38 25h4v85h-4zM40 0q18 18 0 36q-18-18 0-36M38 62Q12 60 10 34q26 4 28 28M42 62q26-2 28-28q-26 4-28 28'/%3E%3C/g%3E%3C/svg%3E");color:#3b2a20}
+.mt{margin:0 -1rem 2rem}.mt svg{display:block}.poms{display:flex;justify-content:space-around;overflow:hidden}.poms i{width:22px;height:48px;flex:none;background:radial-gradient(circle at 50% 11px,var(--c) 10px,transparent 11px),linear-gradient(#e2bd8c,#e2bd8c) 50% 100%/10px 28px no-repeat}
+.card{max-width:32rem;margin:0 auto;padding:2.5rem 1.25rem;background:#fbf0d9;box-shadow:0 10px 35px #7a4a2030;border:1px solid #e9c59a}
+.card h2,.card h3{color:#8d1450}.card h2{font-size:3rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem;border-block:1px solid #e9c59a}
+.confetti{position:fixed;top:-20px;width:8px;height:14px;z-index:5;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--dx),calc(100vh + 40px),0) rotateX(720deg) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.confetti{display:none}}
+.hero h1,.hero p{background:#fff6e6d9;padding:0 .8rem}.hero p:first-of-type{border-radius:12px 12px 0 0}#toran{height:auto;border:0;display:block}#toran i{display:none}#toran img{display:block;width:100%;max-height:120px;object-fit:cover;object-position:top}</style>
+</head>
+<body>
+<div class="toran" id="toran" aria-hidden="true"></div>
+<div class="stage" id="s1"><div class="pin hero">
+<svg viewBox="0 0 300 380" role="img" aria-label="Bride and groom meeting in a palace window"><g id="jharokha"><rect x="92" y="128" width="116" height="142" fill="#fbe3c4"/><g id="she"><image data-k="couple" x="85" y="132" width="130" height="143"/></g><g id="he"></g><image data-k="palace" x="10" y="20" width="280" height="340"/><g id="flowers"></g></g></svg>
+<p>With our elders’ blessings</p><h1><span id="bride"></span> &amp; <span id="groom"></span></h1><p id="dateText"></p><p>Scroll to begin</p></div></div>
+<div class="stage" id="s2"><div class="pin"><svg viewBox="0 0 300 300" role="img" aria-label="Peacock opening its feathers"><g id="fan"></g><image data-k="bird" x="60" y="58.91999999999999" width="180" height="226"/></svg>
+<p id="parents" style="padding:0 1rem"></p><p id="city"></p></div></div>
+<section><h2>Counting the days</h2><div class="count" id="count" aria-live="off"></div></section>
+<div class="mandvo">
+<div class="mt" aria-hidden="true"><img data-k="toran" alt="toran" style="display:block;width:100%;max-height:220px;object-fit:cover;object-position:top"><div class="poms" id="poms"></div></div>
+<div class="card">
+<img data-k="ganesha" alt="ganesha" style="width:110px">
+<p>॥ श्री गणेशाय नमः ॥</p>
+<p><i>With the blessings of the divine<br>and the love of our families,<br>we invite you to our</i></p>
+<h2>Mandvo</h2>
+<h3>Dhyani &amp; Yash</h3>
+<div class="two"><p><i>Daughter of</i><br>Anant and Minaxi Patel</p><p><i>Son of</i><br>Nitin and Kirti Patel</p></div>
+<p><b>Thursday, 21 January 2027</b><br>Mandap Muhurat at 7:00 am<br>Lunch from 11:00 am onwards</p>
+<p>32 Nandanvan Bunglows, Sola Gam Road, Opp. Gujarat State Judicial Acadamy, Sola, Ahmedabad, Gujarat 380060</p>
+</div></div>
+<div class="stage curtains" id="s3"><div class="pin"><div class="curtain l" id="cl"></div><div class="curtain r" id="cr"></div><div class="poms" id="poms2" aria-hidden="true"></div><img class="toran2" data-k="toran" alt="">
+<div class="vivah card">
+<img data-k="rings" alt="rings" style="width:min(140px,16vh)">
+<p>॥ शुभ विवाह ॥</p>
+<h2>The Wedding</h2>
+<h3>Dhyani &amp; Yash</h3>
+<p>take their seven pheras around the sacred fire</p>
+<p><b>Thursday, 21 January 2027</b></p>
+<p>Baraat arrives at 5:00 pm<br><b>Hast melap at 7:00 pm</b><br>Dinner from 7:00 pm onwards</p>
+<p>Hetarth Party Plot, Science City Rd, Sola, Ahmedabad, Gujarat 380060</p>
+</div></div></div>
+<div class="dance" id="dance" aria-hidden="true"><span><img data-k="bride" alt="bride" style="height:220px"></span><span><img data-k="groom" alt="groom" style="height:220px"></span></div>
+
+<section>
+  <h2>Venues</h2>
+  <h3>Mandvo</h3><p>21 January<br>32 Nandanvan Bunglows, Sola Gam Road, Opp. Gujarat State Judicial Acadamy, Sola, Ahmedabad, Gujarat 380060</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=32%20Nandanvan%20Bunglows%2C%20Sola%20Gam%20Road%2C%20Opp.%20Gujarat%20State%20Judicial%20Acadamy%2C%20Sola%2C%20Ahmedabad%2C%20Gujarat%20380060" target="_blank" rel="noopener">Map to the Mandvo</a>
+  <h3 style="margin-top:2rem">Wedding</h3><p>21 January<br><span id="venue"></span></p>
+  <a class="btn" id="map" target="_blank" rel="noopener">Map to the wedding</a>
+</section>
+<section>
+  <h2>Will you join us?</h2>
+  <label for="name">Your name</label><input id="name">
+  <label for="guests">Number of guests</label><input id="guests" type="number" min="1" value="2">
+  <label for="reply">Your reply</label>
+  <select id="reply"><option>Yes, we will be there</option><option>Sorry, we can’t make it</option></select>
+  <a class="btn" id="rsvp" target="_blank" rel="noopener">RSVP to +256 701 446666</a>
+  <a class="btn" id="rsvp2" target="_blank" rel="noopener">RSVP to +91 77780 39377</a>
+</section>
+<script>
+const IMG={"sky": "sky.webp", "palace": "palace.webp", "couple": "couple.webp", "bird": "bird.webp", "feather": "feather.webp", "toran": "toran.webp", "paper": "paper.webp", "ganesha": "ganesha.webp", "rings": "rings.webp", "curtain": "curtain.webp", "bride": "bride.webp", "groom": "groom.webp", "a": "a.webp", "b": "b.webp", "c": "c.webp"};
+document.querySelectorAll("[data-k]").forEach(e=>e.setAttribute(e.tagName==="IMG"?"src":"href",IMG[e.dataset.k]));
+const css=document.createElement("style");css.textContent=`.hero{background:url(${IMG.sky}) center bottom/cover}.mandvo,.curtains .pin{background:url(${IMG.paper}) #f6e8ca}.curtain{background:url(${IMG.curtain}) center/100% 100% #c4807a}.poms{display:none}.curtains .pin>.toran2{position:absolute;top:0;left:0;width:100%;max-height:18vh;object-fit:cover;object-position:top}.dance{font-size:0;align-items:flex-end}`;document.head.append(css);
+// EDIT YOUR DETAILS HERE
+const W={
+ bride:"Dhyani",groom:"Yash",
+ parents:"Daughter of Anant and Minaxi Patel · Son of Nitin and Kirti Patel",
+ date:"2027-01-21T19:00:00+05:30",
+ city:"Ahmedabad",
+ venue:"Hetarth Party Plot, Science City Rd, Sola, Ahmedabad, Gujarat 380060",
+ whatsapp:"256701446666",whatsapp2:"917778039377" // with country code, e.g. 919812345678
+};
+const $=id=>document.getElementById(id);
+["bride","groom","parents","city","venue"].forEach(k=>$(k).textContent=W[k]);
+const when=new Date(W.date);
+$("dateText").textContent=when.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Kolkata"});
+$("toran").innerHTML="<i></i>".repeat(17);
+
+$("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(W.venue);
+function tick(){const s=Math.max(0,(when-Date.now())/1000);$("count").innerHTML=[["days",s/86400],["hours",s/3600%24],["minutes",s/60%60]].map(([l,v])=>`<div><b>${Math.floor(v)}</b>${l}</div>`).join("")}
+tick();setInterval(tick,30000);
+$("toran").insertAdjacentHTML("beforeend",`<img src="${IMG.toran}" alt="">`);
+function link(){const m=`${$("reply").value}. Name: ${$("name").value}. Guests: ${$("guests").value}. (${W.bride} & ${W.groom} wedding)`;$("rsvp").href=`https://wa.me/${W.whatsapp}?text=${encodeURIComponent(m)}`;$("rsvp2").href=`https://wa.me/${W.whatsapp2}?text=${encodeURIComponent(m)}`}
+["name","guests","reply"].forEach(i=>$(i).addEventListener("input",link));link();
+// CONFETTI: change 45 for more or fewer pieces
+for(let i=0;i<30;i++){const e=document.createElement("i"),t=6+Math.random()*7;e.className="confetti";e.setAttribute("aria-hidden","true");e.style.cssText=`left:${Math.random()*100}%;background:${["#e89a0c","#d4146e","#12867c","#f4c95d","#e5533d"][i%5]};animation-duration:${t}s;animation-delay:-${Math.random()*t}s;--dx:${Math.random()*120-60}px`;document.body.append(e)}
+// OTHER FALLING OBJECTS
+["a","b","c","a","b","c","a","b"].forEach((c,i)=>{const e=document.createElement("i"),t=10+Math.random()*7;e.className="confetti";e.innerHTML=`<img src="${IMG[c]}" alt="" style="width:28px">`;e.setAttribute("aria-hidden","true");e.style.cssText=`left:${i*12+4}%;width:auto;height:auto;top:-40px;font:normal 20px/1 sans-serif;animation-duration:${t}s;animation-delay:-${Math.random()*t}s;--dx:${Math.random()*120-60}px`;document.body.append(e)});
+for(let i=0;i<15;i++){const p=document.createElement("i");p.style.setProperty("--c",i%4<2?"#f2b705":"#e8610c");$("poms").append(p)}
+for(let i=0;i<15;i++){const p=document.createElement("i");p.style.setProperty("--c",i%4<2?"#e8610c":"#f2b705");$("poms2").append(p)}
+// MUSIC: to use your own licensed track, put its data: URI or file address in SONG
+let SONG="alfaaz.mp3";
+const mb=document.createElement("button");mb.className="btn";mb.textContent="Play music";mb.style.cssText="position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9;margin:0";document.body.append(mb);
+let ac,out,timer,au,step=0,on=false;
+function tone(f,len,vol){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type="triangle";o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.12);g.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(g).connect(out);o.start(t);o.stop(t+len)}
+function note(){const n=[0,2,4,7,9,7,4,2,4,7,9,12,9,7,4,2][step%16];if(step%8===0){tone(130.81,5,.07);tone(196,5,.05)}tone(523.25*2**(n/12),1.8,.09);step++}
+mb.textContent="Mute";
+let muted=false;
+function start(){
+ if(SONG){au=au||Object.assign(new Audio(SONG),{loop:true,volume:.3,muted,onerror:()=>{SONG="";au=null;start()}});au.play().catch(()=>{});return}
+ if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();out=ac.createGain();out.gain.value=muted?0:.7;out.connect(ac.destination);timer=setInterval(()=>{if(ac.state==="running")note()},650)}
+ ac.resume()}
+addEventListener("load",start);
+["pointerdown","pointerup","touchend","keydown"].forEach(t=>addEventListener(t,start));
+mb.onclick=()=>{muted=!muted;mb.textContent=muted?"Unmute":"Mute";if(au)au.muted=muted;if(out)out.gain.value=muted?0:.7};
+// SCROLL EFFECTS
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const clamp=v=>Math.min(1,Math.max(0,v));
+for(let i=0;i<15;i++)$("fan").innerHTML+=`<g data-a="${-105+i*15}"><image href="${IMG.feather}" x="125" y="30" width="50" height="200" preserveAspectRatio="none"/></g>`;
+const petals=[...Array(14)].map((_,i)=>{const e=document.createElement("i");e.className="petal";e.style.left=(i*37%100)+"%";document.querySelector(".hero").append(e);return e});
+const prog=id=>{const r=$(id).getBoundingClientRect();return still?1:clamp(-r.top/(r.height-innerHeight))};
+let tx=0,ty=0,gx=0,gy=0,raf=0,base=null;
+const lim=v=>Math.max(-1,Math.min(1,v));
+function ease(){tx+=(gx-tx)*.1;ty+=(gy-ty)*.1;frame();raf=Math.abs(gx-tx)+Math.abs(gy-ty)>.002?requestAnimationFrame(ease):0}
+function aim(x,y){if(still)return;gx=lim(x);gy=lim(y);if(!raf)raf=requestAnimationFrame(ease)}
+addEventListener("pointermove",e=>aim(e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1));
+function onTilt(e){if(e.gamma===null)return;if(!base)base=[e.gamma,e.beta];aim((e.gamma-base[0])/20,(e.beta-base[1])/20)}
+const DO=window.DeviceOrientationEvent;
+if(DO&&DO.requestPermission&&!still){const ask=()=>{removeEventListener("click",ask);DO.requestPermission().then(r=>{if(r==="granted")addEventListener("deviceorientation",onTilt)}).catch(()=>{})};addEventListener("click",ask)}
+else addEventListener("deviceorientation",onTilt);
+function frame(){
+ const a=prog("s1"),b=prog("s2"),c=prog("s3");
+ $("jharokha").setAttribute("transform",`translate(${150+tx*10} ${190+ty*7}) rotate(${tx*3}) scale(${1+a*.3}) translate(-150 -190)`);
+ const m=clamp(a*1.6);
+ $("she").setAttribute("transform",`translate(${tx*8} ${60*(1-m)+ty*8})`);
+ $("he").setAttribute("transform",`translate(${30*(1-m)+tx*8} ${60*(1-m)+ty*5})`);
+ $("flowers").setAttribute("transform",`translate(${tx*9} ${ty*6})`);
+ petals.forEach((e,i)=>e.style.translate=`${tx*(10+i*2)}px ${ty*(8+i)}px`);
+ petals.forEach((e,i)=>{e.style.top=((i*23+a*(120+i*9))%100)+"%";e.style.transform=`rotate(${a*500+i*40}deg)`});
+ $("fan").querySelectorAll("g").forEach(g=>g.setAttribute("transform",`rotate(${g.dataset.a*clamp(b*1.5)} 150 230)`));
+ const o=clamp(c*1.6)*101;$("cl").style.transform=`translateX(-${o}%)`;$("cr").style.transform=`translateX(${o}%)`;
+ const d=still?1:clamp((innerHeight-$("dance").getBoundingClientRect().top)/(innerHeight*.6));
+ [...$("dance").children].forEach((e,i)=>e.style.transform=`translateX(${(i?1:-1)*(1-d)*50}vw) rotate(${Math.sin(scrollY/40)*(still?0:10)}deg)`);
+ $("toran").style.transform=still?"":`skewX(${Math.sin(scrollY/90)*4}deg)`;
+}
+addEventListener("scroll",()=>requestAnimationFrame(frame),{passive:true});addEventListener("resize",frame);frame();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("in",e.isIntersecting)));
+document.querySelectorAll(".gal .pop").forEach(e=>io.observe(e));
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Lato:ital,wght@0,300;0,400;1,300&display=swap');
+:root:root:root{color-scheme:light;--bg:#f6ecd9;--card:#fbf0da;--ink:#3b2a20;--rani:#b85c5c;--leaf:#6b7a5a;--gold:#d3a467}
+body{font-family:Lato,sans-serif}
+h1,h2,h3,.card h2,.card h3,#count b{font-family:'Playfair Display',serif;font-style:italic;color:#3b2a20}
+.card h2{color:#b85c5c}
+#toran{display:none}
+.hero,#s2 .pin{background:linear-gradient(175deg,#f3ebcd 0%,#e6bf98 35%,#d49c62 62%,#bd6664 100%)!important}
+#s2 .pin{justify-content:flex-end;padding-bottom:12vh}
+#s2 p{display:none}
+.hero h1,.hero p{background:none;color:#fff8ea;text-shadow:0 1px 8px #6b2a2a80}
+.hero>p{font-size:.9rem;margin:0}.hero #dateText{display:none}
+.hero .count{color:#fff8ea;font-size:.8rem;gap:1.4rem}.hero .count b{color:#fff8ea;font-size:1.3rem}
+.float{position:absolute;width:52px;animation:bob 5s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-22px) rotate(14deg)}}
+.mt img{max-height:200px}
+.card{border-radius:4px;box-shadow:0 14px 45px #7a4a2026;font-weight:300}
+.vivah.card{border-radius:14rem 14rem 4px 4px}
+.curtains .dance{position:absolute;bottom:0;left:0;right:0;z-index:3;gap:1rem;pointer-events:none}
+.curtains .dance img{height:30vh!important}
+.btn{background:#3b2a20;color:#fbf0da;border-radius:4px}
+footer{background:#35251c;color:#f0d9b5;padding:3rem 1rem 6rem}footer h2{color:#f0d9b5;margin:0}
+button.btn[style*="fixed"]{border-radius:99px;border:2px solid #d3a467}
+@media (prefers-reduced-motion:reduce){.float{animation:none}}
+</style>
+<style>.hero #count,.hero #count b{color:#fff8ea}.curtains .dance{justify-content:center;overflow:visible}.curtains .dance span{transform:none!important}.curtains .dance img{height:auto!important;max-height:30vh;max-width:42vw}.curtains .dance span+span img{max-width:24vw}.hero .btn{background:#3b2a20;color:#fbf0da}</style>
+<footer><h2>Dhyani &amp; Yash</h2><p>21 January 2027</p></footer>
+<script>
+const hero=document.querySelector(".hero");
+hero.querySelector("h1").after($("count"));
+[...document.querySelectorAll("section")].forEach(e=>{if(e.querySelector("h2")?.textContent==="Counting the days")e.remove()});
+[["c",6,18],["b",5,62],["a",88,14],["c",86,55]].forEach(([k,x,y],i)=>{const e=new Image();e.src=IMG[k];e.alt="";e.className="float";e.style.cssText=`left:${x}%;top:${y}%;animation-delay:-${i}s`;hero.append(e)});
+$("s3").querySelector(".pin").append($("dance"));
+const fade=()=>$("dance").style.opacity=still?0:1-clamp(prog("s3")*2.5);
+addEventListener("scroll",fade,{passive:true});fade();
+</script>
+</body>
+</html>
