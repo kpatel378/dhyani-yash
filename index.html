@@ -106,7 +106,8 @@ input,select{width:100%;padding:.7rem;font:inherit;color:var(--ink);background:v
 <script>
 const IMG={"sky": "sky.webp", "palace": "palace.webp", "couple": "couple.webp", "bird": "bird.webp", "feather": "feather.webp", "toran": "toran.webp", "paper": "paper.webp", "ganesha": "ganesha.webp", "rings": "rings.webp", "curtain": "curtain.webp", "bride": "bride.webp", "groom": "groom.webp", "a": "a.webp", "b": "b.webp", "c": "c.webp"};
 document.querySelectorAll("[data-k]").forEach(e=>e.setAttribute(e.tagName==="IMG"?"src":"href",IMG[e.dataset.k]));
-const css=document.createElement("style");css.textContent=`.hero{background:url(${IMG.sky}) center bottom/cover}.mandvo,.curtains .pin{background:url(${IMG.paper}) #f6e8ca}.curtain{background:url(${IMG.curtain}) center/100% 100% #c4807a}.poms{display:none}.curtains .pin>.toran2{position:absolute;top:0;left:0;width:100%;max-height:18vh;object-fit:cover;object-position:top}.dance{font-size:0;align-items:flex-end}`;document.head.append(css);
+const css=document.createElement("style");css.textContent=`.hero{background:url(${IMG.sky}) center bottom/cover}.mandvo,.curtains .pin{background:url(${IMG.paper}) #f6e8ca}.curtain{background:#c4807a;display:flex;flex-direction:column}.curtain i{background:url(${IMG.curtain}) 0 0/100% 238.1% no-repeat;flex:none;aspect-ratio:1/.42}.curtain i+i{flex:1;aspect-ratio:auto;background-size:100% 312.5%;background-position:0 61.76%}.curtain i+i+i{flex:none;aspect-ratio:1/.26;background-size:100% 384.6%;background-position:0 100%}.poms{display:none}.curtains .pin>.toran2{position:absolute;top:0;left:0;width:100%;max-height:18vh;object-fit:cover;object-position:top}.dance{font-size:0;align-items:flex-end}`;document.head.append(css);
+["cl","cr"].forEach(id=>document.getElementById(id).innerHTML="<i></i><i></i><i></i>");
 // EDIT YOUR DETAILS HERE
 const W={
  bride:"Dhyani",groom:"Yash",
@@ -165,7 +166,7 @@ const DO=window.DeviceOrientationEvent;
 if(DO&&DO.requestPermission&&!still){const ask=()=>{removeEventListener("click",ask);DO.requestPermission().then(r=>{if(r==="granted")addEventListener("deviceorientation",onTilt)}).catch(()=>{})};addEventListener("click",ask)}
 else addEventListener("deviceorientation",onTilt);
 function frame(){
- const a=prog("s1"),b=prog("s2"),c=prog("s3");
+ const a=prog("s1"),b=still?1:clamp((innerHeight-$("s2").getBoundingClientRect().top)/$("s2").offsetHeight),c=prog("s3");
  $("jharokha").setAttribute("transform",`translate(${150+tx*10} ${190+ty*7}) rotate(${tx*3}) scale(${1+a*.3}) translate(-150 -190)`);
  const m=clamp(a*1.6);
  $("she").setAttribute("transform",`translate(${tx*8} ${60*(1-m)+ty*8})`);
@@ -209,6 +210,8 @@ button.btn[style*="fixed"]{border-radius:99px;border:2px solid #d3a467}
 @media (prefers-reduced-motion:reduce){.float{animation:none}}
 </style>
 <style>.hero #count,.hero #count b{color:#fff8ea}.curtains .dance{justify-content:center;overflow:visible}.curtains .dance span{transform:none!important}.curtains .dance img{height:auto!important;max-height:30vh;max-width:42vw}.curtains .dance span+span img{max-width:24vw}.hero .btn{background:#3b2a20;color:#fbf0da}</style>
+<style>#s2{height:auto}#s2 .pin{position:relative;height:auto;padding:3vh 0 1vh}#s2 svg{max-height:48vh}</style>
+<style>@media (max-aspect-ratio:1/1){.curtain i{background-size:200% 238.1%;aspect-ratio:1/.84}.curtain i+i{background-size:200% 312.5%}.curtain i+i+i{background-size:200% 384.6%;aspect-ratio:1/.52}#cr i{background-position-x:100%}}</style>
 <footer><h2>Dhyani &amp; Yash</h2><p>21 January 2027</p></footer>
 <script>
 const hero=document.querySelector(".hero");
